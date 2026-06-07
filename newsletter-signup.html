@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Newsletter Signup page for Sowad Eusha A4 electronic work portfolio. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sowad Eusha A4 electronic work portfolio for VoltDrive Corporation Ltd.">
+    <title>VoltDrive Portfolio | Newsletter Signup</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body onload="showSignupWelcome()">
+    <div id="wrapper">
+        <header>
+            <img class="logo" src="images/logo.png" alt="VoltDrive SE portfolio logo">
+            <div>
+                <h1>Newsletter Signup</h1>
+                <p class="tagline">HTML5 form styled with pure CSS and validated with JavaScript.</p>
+            </div>
+        </header>
+        <nav aria-label="Main navigation">
+<a class="nav-button " href="index.html">Home</a>
+<a class="nav-button " href="about.html">About</a>
+<a class="nav-button " href="resume.html">Resume</a>
+<a class="nav-button " href="web-development.html">Web Development</a>
+<a class="nav-button " href="digital-design.html">Digital Design</a>
+<a class="nav-button " href="communication.html">Communication</a>
+<a class="nav-button " href="problem-solving.html">Problem Solving</a>
+<a class="nav-button " href="Javascriptpage.html">Newsletter JS</a>
+        </nav>
+        <main>
+
+            <section class="card form-shell">
+                <h2>VoltDrive Corporation Ltd. Newsletter Signup</h2>
+                <p>Please complete the required data below. Fields marked with <span class="required">*</span> are required.</p>
+                <!-- The form uses POST method as required. The action points to a local process page for demonstration. -->
+                <form action="process.html" method="post" onsubmit="return validateSignupForm()">
+                    <div class="form-row">
+                        <div>
+                            <label for="firstName">First Name <span class="required">*</span></label>
+                            <input type="text" id="firstName" name="firstName" maxlength="60" placeholder="Enter first name">
+                        </div>
+                        <div>
+                            <label for="lastName">Last Name <span class="required">*</span></label>
+                            <input type="text" id="lastName" name="lastName" maxlength="60" placeholder="Enter last name">
+                        </div>
+                    </div>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" maxlength="60" placeholder="name@example.com">
+                    <fieldset>
+                        <legend>Age range</legend>
+                        <label><input type="radio" name="ageRange" value="15-25"> 15-25</label>
+                        <label><input type="radio" name="ageRange" value="26-35"> 26-35</label>
+                        <label><input type="radio" name="ageRange" value="36-45"> 36-45</label>
+                        <label><input type="radio" name="ageRange" value="46-55"> 46-55</label>
+                        <label><input type="radio" name="ageRange" value="55+"> 55+</label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>VoltDrive services of interest</legend>
+                        <div class="check-grid">
+                            <label><input type="checkbox" name="services" value="evConsultation"> EV consultation</label>
+                            <label><input type="checkbox" name="services" value="chargingSetup"> Charging setup</label>
+                            <label><input type="checkbox" name="services" value="fleetSupport"> Fleet support</label>
+                            <label><input type="checkbox" name="services" value="batteryCare"> Battery care</label>
+                            <label><input type="checkbox" name="services" value="smartApp"> Smart app updates</label>
+                        </div>
+                    </fieldset>
+                    <label for="message">Comments or questions</label>
+                    <textarea id="message" name="message" cols="60" rows="3" placeholder="Tell us what you want to hear about..."></textarea>
+                    <div>
+                        <input type="submit" value="Submit Signup">
+                        <input type="reset" value="Reset Form">
+                    </div>
+                </form>
+            </section>
+
+        </main>
+        <footer>
+            <p><strong>Contact:</strong> <a href="mailto:sowadeusha@gmail.com">sowadeusha@gmail.com</a> | <a href="tel:0469837538">0469837538</a></p>
+            <p>&copy; 2026 Sowad Eusha. This portfolio was prepared for Assessment 4 using original written content, local media, portfolio diagrams and referenced project material.</p>
+        </footer>
+    </div>
+</body>
+</html>
