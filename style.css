@@ -1,0 +1,94 @@
+/*
+   VoltDrive A4 Portfolio - main external stylesheet.
+   This single CSS file is reused by every page to improve consistency and code reusability.
+*/
+:root{
+    --navy:#0f172a;
+    --deep:#102a43;
+    --teal:#0f766e;
+    --aqua:#14b8a6;
+    --mint:#e6fffb;
+    --sky:#e0f2fe;
+    --white:#ffffff;
+    --muted:#64748b;
+    --soft:#f8fafc;
+    --line:#dbeafe;
+    --shadow:0 18px 45px rgba(15,23,42,0.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#ecfeff 0%,#f8fafc 40%,#eff6ff 100%);
+    color:var(--navy);
+    line-height:1.6;
+}
+a{color:var(--teal);}
+a:hover{color:#0e7490;}
+#wrapper{max-width:1180px;margin:0 auto;background:rgba(255,255,255,.92);min-height:100vh;box-shadow:0 0 60px rgba(15,23,42,.08);}
+header{
+    display:flex;align-items:center;gap:22px;padding:26px 34px;
+    background:radial-gradient(circle at top left, rgba(20,184,166,.45), transparent 38%), linear-gradient(120deg,#0f172a,#164e63);
+    color:var(--white);
+}
+.logo{width:82px;height:82px;object-fit:cover;border-radius:22px;border:2px solid rgba(255,255,255,.75);box-shadow:0 8px 25px rgba(0,0,0,.25);}
+h1{font-size:2.15rem;margin:0;letter-spacing:.3px;}
+.tagline{margin:.2rem 0 0;color:#dbeafe;max-width:850px;}
+nav{display:flex;flex-wrap:wrap;gap:10px;padding:14px 34px;background:#cffafe;border-bottom:1px solid var(--line);}
+.nav-button{display:inline-block;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:999px;background:var(--white);color:#164e63;border:1px solid rgba(15,118,110,.22);transition:.2s ease;}
+.nav-button:hover,.nav-button.active{background:linear-gradient(135deg,var(--teal),#0891b2);color:white;transform:translateY(-1px);box-shadow:0 8px 20px rgba(8,145,178,.23);}
+main{padding:32px 34px 42px;}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;}
+.card{background:rgba(255,255,255,.96);border:1px solid #dbeafe;border-radius:24px;padding:24px;margin-bottom:24px;box-shadow:var(--shadow);}
+.card.compact{padding:18px;}
+.hero-card{background:linear-gradient(135deg,#ffffff,#ecfeff);}
+h2{font-size:1.55rem;margin:0 0 12px;color:#0f172a;}
+h3{margin:12px 0 8px;color:#164e63;}
+.highlight{color:var(--teal);font-weight:800;}
+.hero-image,.wide-image{width:100%;border-radius:22px;box-shadow:var(--shadow);border:1px solid #dbeafe;}
+.grid-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;}
+.grid-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.skill-card{border-left:6px solid var(--aqua);}
+.badge{display:inline-block;background:#ccfbf1;color:#115e59;padding:5px 10px;border-radius:999px;font-size:.85rem;font-weight:800;margin:4px 4px 4px 0;}
+ul,ol{padding-left:22px;}
+table{width:100%;border-collapse:collapse;overflow:hidden;border-radius:14px;background:white;}
+th,td{border:1px solid #cbd5e1;padding:12px;text-align:left;vertical-align:top;}
+th{background:#164e63;color:white;}
+tr:nth-child(even) td{background:#f8fafc;}
+.about-layout{display:grid;grid-template-columns:300px 1fr;gap:24px;}
+.profile-image{display:block;width:160px;height:160px;margin:0 auto 16px;border-radius:50%;background:#e0f2fe;padding:12px;}
+.media-box{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start;}
+audio,video{width:100%;border-radius:16px;}
+.intro-video{background:#0f172a;}
+.callout{background:#ecfeff;border:1px solid #99f6e4;border-left:6px solid var(--teal);border-radius:18px;padding:18px;margin:18px 0;}
+.button-link,button,input[type=submit],input[type=reset]{border:0;border-radius:999px;padding:12px 18px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block;margin:6px 6px 6px 0;}
+.button-link,.primary,input[type=submit]{background:linear-gradient(135deg,var(--teal),#0891b2);color:white;box-shadow:0 10px 24px rgba(15,118,110,.2);}
+.secondary,input[type=reset]{background:#e2e8f0;color:#0f172a;}
+.form-shell{max-width:850px;margin:0 auto;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+label{font-weight:800;display:block;margin:10px 0 6px;}
+input[type=text],input[type=email],textarea{width:100%;padding:12px 14px;border:1px solid #94a3b8;border-radius:14px;font-size:1rem;background:white;}
+fieldset{border:1px solid #cbd5e1;border-radius:18px;margin:16px 0;padding:16px;background:#f8fafc;}
+legend{font-weight:900;color:#164e63;padding:0 8px;}
+.check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+.required{color:#dc2626;font-weight:900;}
+footer{padding:24px 34px;background:#0f172a;color:#dbeafe;}
+footer a{color:#99f6e4;}
+.small{font-size:.92rem;color:var(--muted);}
+.print-note{display:none;}
+@media(max-width:850px){
+    header{padding:22px;align-items:flex-start;} nav{padding:12px 22px;} main{padding:24px 22px;}
+    .hero,.grid-two,.grid-three,.media-box,.about-layout,.form-row{grid-template-columns:1fr;}
+    h1{font-size:1.75rem;}
+}
+@media print{
+    body{background:white;color:black;font-size:12pt;}
+    #wrapper{box-shadow:none;max-width:100%;}
+    header{background:white;color:black;padding:10px 0;border-bottom:2px solid #000;}
+    .tagline, footer{color:black;}
+    nav,.media-box,video,audio,.button-link,button{display:none!important;}
+    .card{box-shadow:none;border:1px solid #666;break-inside:avoid;}
+    a{color:black;text-decoration:none;}
+    .print-note{display:block;}
+}
